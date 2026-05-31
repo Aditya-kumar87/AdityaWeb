@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agricultural Waste Management & Environmental Impact Analysis</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <div class="leaf leaf-1"></div>
+            <div class="leaf leaf-2"></div>
+            <div class="leaf leaf-3"></div>
+            <div class="leaf leaf-4"></div>
+        </div>
+        <p class="loading-text" data-translate="loadingText">Sustainable Future Loading...</p>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-leaf"></i>
+                <span>AdityaWeb</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link" data-translate="home">Home</a></li>
+                <li><a href="#introduction" class="nav-link" data-translate="introduction">Introduction</a></li>
+                <li><a href="#types" class="nav-link" data-translate="types">Types</a></li>
+                <li><a href="#impact" class="nav-link" data-translate="impact">Impact</a></li>
+                <li><a href="#solutions" class="nav-link" data-translate="solutions">Solutions</a></li>
+                <li><a href="#technologies" class="nav-link" data-translate="smarttech">Smart Tech</a></li>
+                <li><a href="#contact" class="nav-link" data-translate="contact">Contact</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="language-selector" id="languageSelector">
+                <select id="languageSelect" class="lang-select">
+                    <option value="en">English</option>
+                    <option value="hi">हिन्दी</option>
+                    <option value="es">Español</option>
+                    <option value="fr">Français</option>
+                    <option value="zh">中文</option>
+                </select>
+            </div>
+            <div class="theme-toggle" id="themeToggle" title="Cycle themes: Dark → Light → Navy">
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="animated-bg"></div>
+            <div class="particles"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title" data-translate="heroTitle">Agricultural Waste Management</h1>
+            <p class="hero-subtitle" data-translate="heroSubtitle">Transforming Agricultural Waste into Sustainable Resources for a Greener Future.</p>
+            
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="document.getElementById('introduction').scrollIntoView({behavior: 'smooth'})">
+                    <span data-translate="exploreMore">Explore More</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+                <button class="btn btn-secondary" onclick="document.getElementById('solutions').scrollIntoView({behavior: 'smooth'})">
+                    <span data-translate="learnSustainability">Learn About Sustainability</span>
+                    <i class="fas fa-book"></i>
+                </button>
+            </div>
+
+            <!-- Floating Cards -->
+            <div class="floating-cards">
+                <div class="floating-card" style="--delay: 0s;">
+                    <div class="card-icon"><i class="fas fa-seedling"></i></div>
+                    <p data-translate="sustainable">Sustainable</p>
+                </div>
+                <div class="floating-card" style="--delay: 0.3s;">
+                    <div class="card-icon"><i class="fas fa-leaf"></i></div>
+                    <p data-translate="ecoFriendly">Eco-Friendly</p>
+                </div>
+                <div class="floating-card" style="--delay: 0.6s;">
+                    <div class="card-icon"><i class="fas fa-earth-americas"></i></div>
+                    <p data-translate="greenFuture">Green Future</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <div class="arrow">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="introduction" id="introduction">
+        <div class="container">
+            <h2 class="section-title">What is Agricultural Waste?</h2>
+            <p class="section-subtitle">Understanding the foundation of sustainable agriculture</p>
+
+            <div class="intro-cards">
+                <div class="intro-card reveal-animate">
+                    <div class="card-header">
+                        <i class="fas fa-trash-alt"></i>
+                    </div>
+                    <h3>What is Agricultural Waste?</h3>
+                    <p>Agricultural waste includes crop residues (rice straw, wheat straw), animal manure, plant-based waste, and agro-industrial byproducts. These are organic materials generated during farming and food production activities.</p>
+                </div>
+
+                <div class="intro-card reveal-animate" style="--delay: 0.2s;">
+                    <div class="card-header">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3>Why is it Generated?</h3>
+                    <p>Agricultural waste is produced as a natural byproduct of farming operations including harvesting, processing, and livestock management. With growing population and food demand, waste generation has increased significantly.</p>
+                </div>
+
+                <div class="intro-card reveal-animate" style="--delay: 0.4s;">
+                    <div class="card-header">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Environmental Importance</h3>
+                    <p>Proper management of agricultural waste is crucial for environmental sustainability, reducing pollution, improving soil health, and creating renewable resources like biogas and organic fertilizers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Importance Section -->
+    <section class="importance" id="importance">
+        <div class="container">
+            <h2 class="section-title">Importance of Agricultural Waste Management</h2>
+            <p class="section-subtitle">Why sustainable waste management matters</p>
+
+            <div class="importance-grid">
+                <div class="importance-item reveal-animate">
+                    <div class="circular-progress">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="50" r="45" class="progress-bg"></circle>
+                            <circle cx="50" cy="50" r="45" class="progress-fill" style="--percentage: 85;"></circle>
+                        </svg>
+                        <div class="progress-text">
+                            <span class="counter" data-target="85">0</span>%
+                        </div>
+                    </div>
+                    <h3>Reduces Pollution</h3>
+                    <p>Proper disposal prevents air and water contamination</p>
+                </div>
+
+                <div class="importance-item reveal-animate" style="--delay: 0.2s;">
+                    <div class="circular-progress">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="50" r="45" class="progress-bg"></circle>
+                            <circle cx="50" cy="50" r="45" class="progress-fill" style="--percentage: 92;"></circle>
+                        </svg>
+                        <div class="progress-text">
+                            <span class="counter" data-target="92">0</span>%
+                        </div>
+                    </div>
+                    <h3>Soil Fertility</h3>
+                    <p>Converts waste into valuable nutrients for soil</p>
+                </div>
+
+                <div class="importance-item reveal-animate" style="--delay: 0.4s;">
+                    <div class="circular-progress">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="50" r="45" class="progress-bg"></circle>
+                            <circle cx="50" cy="50" r="45" class="progress-fill" style="--percentage: 88;"></circle>
+                        </svg>
+                        <div class="progress-text">
+                            <span class="counter" data-target="88">0</span>%
+                        </div>
+                    </div>
+                    <h3>Renewable Energy</h3>
+                    <p>Generates biogas and biomass energy sources</p>
+                </div>
+
+                <div class="importance-item reveal-animate" style="--delay: 0.6s;">
+                    <div class="circular-progress">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="50" r="45" class="progress-bg"></circle>
+                            <circle cx="50" cy="50" r="45" class="progress-fill" style="--percentage: 90;"></circle>
+                        </svg>
+                        <div class="progress-text">
+                            <span class="counter" data-target="90">0</span>%
+                        </div>
+                    </div>
+                    <h3>Sustainable Agriculture</h3>
+                    <p>Supports eco-friendly farming practices</p>
+                </div>
+
+                <div class="importance-item reveal-animate" style="--delay: 0.8s;">
+                    <div class="circular-progress">
+                        <svg viewBox="0 0 100 100">
+                            <circle cx="50" cy="50" r="45" class="progress-bg"></circle>
+                            <circle cx="50" cy="50" r="45" class="progress-fill" style="--percentage: 87;"></circle>
+                        </svg>
+                        <div class="progress-text">
+                            <span class="counter" data-target="87">0</span>%
+                        </div>
+                    </div>
+                    <h3>Reduce Emissions</h3>
+                    <p>Minimizes greenhouse gas release</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Types of Agricultural Waste -->
+    <section class="types" id="types">
+        <div class="container">
+            <h2 class="section-title">Types of Agricultural Waste</h2>
+            <p class="section-subtitle">Understanding different waste categories</p>
+
+            <div class="types-grid">
+                <div class="waste-card reveal-animate">
+                    <div class="waste-card-header">
+                        <i class="fas fa-sheaf"></i>
+                        <h3>Crop Residue Waste</h3>
+                    </div>
+                    <p class="waste-description">Remains after crop harvesting and processing</p>
+                    <div class="examples">
+                        <span class="example-tag">Rice Straw</span>
+                        <span class="example-tag">Wheat Straw</span>
+                        <span class="example-tag">Sugarcane Leaves</span>
+                    </div>
+                    <button class="read-more-btn" onclick="toggleDetails(this)">
+                        Read More <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="hidden-content">
+                        <p>Crop residues are the leftover plant material after harvesting. They include straw, stalks, leaves, and husks. These materials are abundant and can be utilized for multiple purposes including animal feed, bedding, compost, and biofuel production.</p>
+                    </div>
+                </div>
+
+                <div class="waste-card reveal-animate" style="--delay: 0.2s;">
+                    <div class="waste-card-header">
+                        <i class="fas fa-cow"></i>
+                        <h3>Animal Waste</h3>
+                    </div>
+                    <p class="waste-description">Byproducts from livestock farming</p>
+                    <div class="examples">
+                        <span class="example-tag">Cow Dung</span>
+                        <span class="example-tag">Poultry Litter</span>
+                        <span class="example-tag">Animal Manure</span>
+                    </div>
+                    <button class="read-more-btn" onclick="toggleDetails(this)">
+                        Read More <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="hidden-content">
+                        <p>Animal waste includes manure and litter from cattle, poultry, and other livestock. These are rich in nitrogen and can be directly used as fertilizers or processed into biogas through anaerobic digestion, providing both nutrients and energy.</p>
+                    </div>
+                </div>
+
+                <div class="waste-card reveal-animate" style="--delay: 0.4s;">
+                    <div class="waste-card-header">
+                        <i class="fas fa-leaf"></i>
+                        <h3>Agro-Industrial Waste</h3>
+                    </div>
+                    <p class="waste-description">Processing byproducts and food waste</p>
+                    <div class="examples">
+                        <span class="example-tag">Rice Husk</span>
+                        <span class="example-tag">Fruit Peels</span>
+                        <span class="example-tag">Vegetable Waste</span>
+                    </div>
+                    <button class="read-more-btn" onclick="toggleDetails(this)">
+                        Read More <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="hidden-content">
+                        <p>Agro-industrial waste comes from food processing facilities including rice mills, sugar mills, and fruit/vegetable processing units. These byproducts contain valuable nutrients and can be converted into high-quality organic fertilizers or energy sources.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Environmental Impact Analysis -->
+    <section class="impact" id="impact">
+        <div class="container">
+            <h2 class="section-title">Environmental Impact Analysis</h2>
+            <p class="section-subtitle">Understanding the consequences of improper waste management</p>
+
+            <div class="impact-grid">
+                <div class="impact-card reveal-animate">
+                    <div class="impact-header air">
+                        <i class="fas fa-wind"></i>
+                    </div>
+                    <h3>Air Pollution</h3>
+                    <p>Crop burning releases harmful gases and particulate matter into the atmosphere, creating smog and reducing air quality.</p>
+                    <div class="stat">
+                        <span class="stat-number">234M</span>
+                        <span class="stat-label">tons of CO₂ emissions/year</span>
+                    </div>
+                </div>
+
+                <div class="impact-card reveal-animate" style="--delay: 0.2s;">
+                    <div class="impact-header water">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <h3>Water Pollution</h3>
+                    <p>Chemical runoff and decomposing waste contaminate water bodies, harming aquatic life and water quality.</p>
+                    <div class="stat">
+                        <span class="stat-number">40%</span>
+                        <span class="stat-label">of water pollution from agriculture</span>
+                    </div>
+                </div>
+
+                <div class="impact-card reveal-animate" style="--delay: 0.4s;">
+                    <div class="impact-header soil">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3>Soil Contamination</h3>
+                    <p>Improper disposal leads to soil degradation, reduced fertility, and loss of beneficial microorganisms.</p>
+                    <div class="stat">
+                        <span class="stat-number">1M</span>
+                        <span class="stat-label">hectares affected annually</span>
+                    </div>
+                </div>
+
+                <div class="impact-card reveal-animate" style="--delay: 0.6s;">
+                    <div class="impact-header climate">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>Climate Change</h3>
+                    <p>Agricultural waste contributes significantly to greenhouse gas emissions, accelerating global warming.</p>
+                    <div class="stat">
+                        <span class="stat-number">14%</span>
+                        <span class="stat-label">of global GHG from agriculture</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agricultural Waste Utilization -->
+    <section class="utilization" id="solutions">
+        <div class="container">
+            <h2 class="section-title">Agricultural Waste Utilization</h2>
+            <p class="section-subtitle">Converting waste into valuable resources</p>
+
+            <div class="utilization-grid">
+                <div class="util-card reveal-animate">
+                    <div class="util-icon biogas">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>Biogas Production</h3>
+                    <p>Anaerobic digestion of organic waste produces methane-rich biogas for cooking and electricity generation.</p>
+                    <div class="util-glow"></div>
+                </div>
+
+                <div class="util-card reveal-animate" style="--delay: 0.2s;">
+                    <div class="util-icon fertilizer">
+                        <i class="fas fa-seed"></i>
+                    </div>
+                    <h3>Organic Fertilizer</h3>
+                    <p>Composted agricultural waste creates nutrient-rich fertilizer for sustainable and organic farming.</p>
+                    <div class="util-glow"></div>
+                </div>
+
+                <div class="util-card reveal-animate" style="--delay: 0.4s;">
+                    <div class="util-icon feed">
+                        <i class="fas fa-bowl-food"></i>
+                    </div>
+                    <h3>Animal Feed</h3>
+                    <p>Processed crop residues and agro-industrial waste serve as nutritious feed for livestock.</p>
+                    <div class="util-glow"></div>
+                </div>
+
+                <div class="util-card reveal-animate" style="--delay: 0.6s;">
+                    <div class="util-icon biofuel">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Biofuel Production</h3>
+                    <p>Agricultural waste can be converted into ethanol and biodiesel for clean transportation fuel.</p>
+                    <div class="util-glow"></div>
+                </div>
+
+                <div class="util-card reveal-animate" style="--delay: 0.8s;">
+                    <div class="util-icon biomass">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Biomass Energy</h3>
+                    <p>Direct combustion of waste biomass provides heat and electricity for industrial and residential use.</p>
+                    <div class="util-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Waste Management Techniques -->
+    <section class="techniques" id="techniques">
+        <div class="container">
+            <h2 class="section-title">Waste Management Techniques</h2>
+            <p class="section-subtitle">Modern approaches to sustainable waste processing</p>
+
+            <div class="timeline">
+                <div class="timeline-item reveal-animate">
+                    <div class="timeline-marker">1</div>
+                    <div class="timeline-content">
+                        <h3>Composting</h3>
+                        <p>Controlled decomposition of organic waste in aerobic conditions, converting it into nutrient-rich compost within 3-6 months.</p>
+                        <div class="technique-icon">
+                            <i class="fas fa-cube"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal-animate" style="--delay: 0.2s;">
+                    <div class="timeline-marker">2</div>
+                    <div class="timeline-content">
+                        <h3>Vermicomposting</h3>
+                        <p>Uses earthworms to decompose organic matter, creating high-quality compost with enhanced nutrients for soil enrichment.</p>
+                        <div class="technique-icon">
+                            <i class="fas fa-worm"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal-animate" style="--delay: 0.4s;">
+                    <div class="timeline-marker">3</div>
+                    <div class="timeline-content">
+                        <h3>Anaerobic Digestion</h3>
+                        <p>Bacterial breakdown of organic waste without oxygen, producing biogas and nutrient-rich digestate for multiple uses.</p>
+                        <div class="technique-icon">
+                            <i class="fas fa-flask-vial"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal-animate" style="--delay: 0.6s;">
+                    <div class="timeline-marker">4</div>
+                    <div class="timeline-content">
+                        <h3>Biomass Energy</h3>
+                        <p>Direct combustion or conversion of agricultural waste into thermal and electrical energy for sustainable power generation.</p>
+                        <div class="technique-icon">
+                            <i class="fas fa-power-off"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal-animate" style="--delay: 0.8s;">
+                    <div class="timeline-marker">5</div>
+                    <div class="timeline-content">
+                        <h3>Recycling Residues</h3>
+                        <p>Converting agricultural residues into paper, cardboard, bioplastics, and construction materials for industrial applications.</p>
+                        <div class="technique-icon">
+                            <i class="fas fa-recycle"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Government Initiatives -->
+    <section class="initiatives" id="initiatives">
+        <div class="container">
+            <h2 class="section-title">Government Initiatives</h2>
+            <p class="section-subtitle">Supporting sustainable agricultural practices</p>
+
+            <div class="initiatives-grid">
+                <div class="initiative-card reveal-animate">
+                    <div class="initiative-badge">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Promotion of Biogas Plants</h3>
+                    <p>Government subsidizes installation of biogas digesters for farming communities to convert animal waste into clean energy and organic fertilizer.</p>
+                    <span class="initiative-tag">Energy Independence</span>
+                </div>
+
+                <div class="initiative-card reveal-animate" style="--delay: 0.2s;">
+                    <div class="initiative-badge">
+                        <i class="fas fa-coins"></i>
+                    </div>
+                    <h3>Biomass Plant Subsidies</h3>
+                    <p>Financial incentives for establishing large-scale biomass power plants to utilize agricultural residues as renewable energy sources.</p>
+                    <span class="initiative-tag">Renewable Energy</span>
+                </div>
+
+                <div class="initiative-card reveal-animate" style="--delay: 0.4s;">
+                    <div class="initiative-badge">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Farmer Awareness</h3>
+                    <p>Educational programs and training workshops to educate farmers about proper waste management and sustainable agricultural practices.</p>
+                    <span class="initiative-tag">Education</span>
+                </div>
+
+                <div class="initiative-card reveal-animate" style="--delay: 0.6s;">
+                    <div class="initiative-badge">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Crop Burning Policies</h3>
+                    <p>Strict regulations and enforcement to discourage crop burning, promoting alternative waste management and utilization methods.</p>
+                    <span class="initiative-tag">Policy</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Smart Future Technologies -->
+    <section class="technologies" id="technologies">
+        <div class="container">
+            <h2 class="section-title">Smart Future Technologies</h2>
+            <p class="section-subtitle">Leveraging innovation for sustainable agriculture</p>
+
+            <div class="tech-grid">
+                <div class="tech-card reveal-animate">
+                    <div class="tech-card-top">
+                        <div class="tech-icon ai">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                    </div>
+                    <h3>AI-Based Monitoring</h3>
+                    <p>Machine learning algorithms track waste composition, predict biogas production, and optimize processing conditions in real-time.</p>
+                    <div class="neon-glow"></div>
+                </div>
+
+                <div class="tech-card reveal-animate" style="--delay: 0.2s;">
+                    <div class="tech-card-top">
+                        <div class="tech-icon smart">
+                            <i class="fas fa-microchip"></i>
+                        </div>
+                    </div>
+                    <h3>Smart Composting</h3>
+                    <p>IoT-enabled composting systems automatically monitor temperature, moisture, and nutrient levels for optimal decomposition.</p>
+                    <div class="neon-glow"></div>
+                </div>
+
+                <div class="tech-card reveal-animate" style="--delay: 0.4s;">
+                    <div class="tech-card-top">
+                        <div class="tech-icon iot">
+                            <i class="fas fa-wifi"></i>
+                        </div>
+                    </div>
+                    <h3>IoT Sensors</h3>
+                    <p>Connected sensors distributed across farms continuously measure waste parameters and provide real-time data analytics for optimization.</p>
+                    <div class="neon-glow"></div>
+                </div>
+
+                <div class="tech-card reveal-animate" style="--delay: 0.6s;">
+                    <div class="tech-card-top">
+                        <div class="tech-icon drone">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                    </div>
+                    <h3>Drone Monitoring</h3>
+                    <p>Autonomous drones survey agricultural fields, identify waste accumulation areas, and assess environmental impact of farming practices.</p>
+                    <div class="neon-glow"></div>
+                </div>
+
+                <div class="tech-card reveal-animate" style="--delay: 0.8s;">
+                    <div class="tech-card-top">
+                        <div class="tech-icon smart-farm">
+                            <i class="fas fa-tractor"></i>
+                        </div>
+                    </div>
+                    <h3>Smart Farming</h3>
+                    <p>Integrated systems combining IoT, AI, and automation to optimize crop production while minimizing waste generation and environmental impact.</p>
+                    <div class="neon-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    
+
+
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Join us in building a sustainable future</p>
+
+            <div class="contact-content">
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Galgotias University</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>7479547068</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>aditya70687454@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team" id="team">
+        <div class="container">
+            <h2 class="section-title">Our Dedicated Team</h2>
+            <p class="section-subtitle">Meet the innovators driving sustainable change</p>
+
+            <div class="team-grid">
+                <div class="team-member reveal-animate">
+                    <div class="member-image">
+                        <div class="placeholder-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <h3>Aditya Kumar</h3>
+                    <p></p>
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="team-member reveal-animate" style="--delay: 0.1s;">
+                    <div class="member-image">
+                        <div class="placeholder-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <h3>Aditya Mishra</h3>
+                    <p></p>
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="team-member reveal-animate" style="--delay: 0.2s;">
+                    <div class="member-image">
+                        <div class="placeholder-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <h3>Raj Singh</h3>
+                    <p></p>
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+               <!-- Prateek nameeeee -->
+
+                <div class="team-member reveal-animate" style="--delay: 0.4s;">
+                    <div class="member-image">
+                        <div class="placeholder-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <h3>Shashank </h3>
+                    <p></p>
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="team-member reveal-animate" style="--delay: 0.5s;">
+                    <div class="member-image">
+                        <div class="placeholder-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <h3>Shriyansh sharma </h3>
+                    <p></p>
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="team-member reveal-animate" style="--delay: 0.6s;">
+                    <div class="member-image">
+                        <div class="placeholder-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <h3>Utkarsh Raj</h3>
+                    <p></p>
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4 data-translate="quickLinks">Quick Links</h4>
+                    <ul>
+                        <li><a href="#home" data-translate="home">Home</a></li>
+                        <li><a href="#introduction" data-translate="introduction">About</a></li>
+                        <li><a href="#solutions" data-translate="solutions">Solutions</a></li>
+                        <li><a href="#contact" data-translate="contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="resources">Resources</h4>
+                    <ul>
+                        <li><a href="#" data-translate="researchPapers">Research Papers</a></li>
+                        <li><a href="#" data-translate="caseStudies">Case Studies</a></li>
+                        <li><a href="#" data-translate="documentation">Documentation</a></li>
+                        <li><a href="#" data-translate="blog">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="followUs">Follow Us</h4>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>"The greatest threat to our planet is the belief that someone else will save it." - Robert Swan</p>
+                <p>&copy; 2024 AdityaWeb. All rights reserved. | Transforming Agricultural Waste into Sustainable Future</p>
+            </div>
+        </div>
+    </footer>
+
+    
+    <section class="thank-you" id="thankyou">
+        <div class="thank-you-content">
+            <div class="thank-you-icon">
+                <i class="fas fa-leaf"></i>
+            </div>
+            <h2>Thank You</h2>
+            <p>For exploring the future of sustainable agricultural waste management</p>
+            <p class="subtitle">Together, we're building a greener tomorrow</p>
+            <button class="btn btn-primary" onclick="document.getElementById('home').scrollIntoView({behavior: 'smooth'})">
+                <span data-translate="backToTop">Back to Top</span>
+            </button>
+        </div>
+    </section>
+
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
